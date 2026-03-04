@@ -1,0 +1,5 @@
+{
+  "name": "GridGuard Live Monitoring Dashboard",
+  "description": "A live monitoring dashboard for IoT-based fault detection systems. It visualizes real-time current data, device status, and location on a map, with the ability to manage multiple devices and leverage AI for fault analysis.",
+  "requestFramePermissions": []
+}
